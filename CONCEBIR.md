@@ -14,3 +14,17 @@ su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mor
 ## OBJETIVO GENERAL:
 
 Desarrollar un programa que permita brindar información de los sitios de atención hospitalarios para que las personas puedan saber en qué sitio les brindan un servicio médico.
+
+## DIAGRAMA DE ESPINA DE PESCADO:
+
+## IDENTIFICACIÓN DE LOS INTERESADOS:
+* Claudia Arango Ocampo
+* Diego Arango Ocampo
+* Blanca Nery Higuita Rueda
+* Luz Marina Rueda Manco
+* Jorge Arango Ocampo
+
+
+## VISIÓN DEL PRODUCTO:
+
+## VALIDACIÓN DE CINCO USUARIOS:
