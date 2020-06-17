@@ -1,4 +1,4 @@
-DESCRIPCIÓN DETALLADA DEL PROBLEMA: 
+## DESCRIPCIÓN DETALLADA DEL PROBLEMA: 
 
 En la ciudad de Medellín, el porcentaje de mortalidad de
 personas a causa de no recibir una atención oportuna de salud como en casos de enfermedades
@@ -6,11 +6,11 @@ terminales, accidentes o pacientes en estado crítico que no reciben una atenci�
 cuentan con un servicio que les permita identificar los sitios de atención para que no se esté movilizando
 de un sitio a otro donde no le van a prestar el servicio de salud.
 
-ALCANCE: 
+## ALCANCE: 
 
 Ayudar a las personas ahorrar tiempo y dinero para que puedan adquirir una mejor atención en
 su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mortalidad.
 
-OBJETIVO GENERAL:
+## OBJETIVO GENERAL:
 
 Desarrollar un programa que permita brindar información de los sitios de atención hospitalarios para que las personas puedan saber en qué sitio les brindan un servicio médico.
