@@ -12,4 +12,5 @@ Ayudar a las personas ahorrar tiempo y dinero para que puedan adquirir una mejor
 su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mortalidad.
 
 OBJETIVO GENERAL:
+
 Desarrollar un programa que permita brindar información de los sitios de atención hospitalarios para que las personas puedan saber en qué sitio les brindan un servicio médico.
