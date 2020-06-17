@@ -17,6 +17,8 @@ Desarrollar un programa que permita brindar información de los sitios de atenci
 
 ## DIAGRAMA DE ESPINA DE PESCADO:
 
+
+
 ## IDENTIFICACIÓN DE LOS INTERESADOS:
 * Claudia Arango Ocampo
 * Diego Arango Ocampo
