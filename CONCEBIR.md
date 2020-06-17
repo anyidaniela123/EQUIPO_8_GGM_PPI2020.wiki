@@ -1,4 +1,4 @@
-## DESCRIPCIÓN DETALLADA DEL PROBLEMA: 
+## DESCRIPCIÓN DEL PROBLEMA: 
 
 En la ciudad de Medellín, el porcentaje de mortalidad de
 personas a causa de no recibir una atención oportuna de salud como en casos de enfermedades
