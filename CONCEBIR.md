@@ -26,5 +26,6 @@ Desarrollar un programa que permita brindar información de los sitios de atenci
 
 
 ## VISIÓN DEL PRODUCTO:
+Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de emergencia 
 
 ## VALIDACIÓN DE CINCO USUARIOS:
