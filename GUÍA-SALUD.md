@@ -2,8 +2,6 @@ GUÍA-SALUD es una aplicación que le permitirá a las personas saber en que pun
 
 INTEGRANTES:
 
-
 STEFANY DAHIANA DURANGO ARANGO
-
 
 ANYI DANIELA TANGARIFE RUEDA
