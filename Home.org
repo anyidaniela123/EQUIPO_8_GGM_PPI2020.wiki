@@ -7,6 +7,4 @@ GUÍA-SALUD es una aplicación que le permitirá a las personas saber en que pun
 STEFANY DAHIANA DURANGO ARANGO
 
 ANYI DANIELA TANGARIFE RUEDA
-** DIAGRAMA ESPINA DE PESCADO
-[[https://raw.githubusercontent.com/anyidaniela123/griddb/master/Diapositiva1%20(1).JPG]]
 
