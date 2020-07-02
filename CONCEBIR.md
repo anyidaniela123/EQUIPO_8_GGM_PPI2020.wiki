@@ -33,5 +33,6 @@ Crear y liderar una aplicación móvil innovadora, segura e integral para lograr
 ![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/Presentaci%C3%B3n1%20(1).jpg)
 ![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/1.JPG)
 ![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/2.JPG)
+![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/3.JPG)
 
 ## VALIDACIÓN DE CINCO USUARIOS:
