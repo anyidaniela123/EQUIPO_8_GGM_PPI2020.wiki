@@ -16,6 +16,7 @@ su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mor
 Desarrollar un programa que permita brindar información de los sitios de atención hospitalarios para que las personas puedan saber en qué sitio les brindan un servicio médico.
 
 ## DIAGRAMA DE ESPINA DE PESCADO:
+![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/Diapositiva1%20(1).JPG)
 
 
 ## IDENTIFICACIÓN DE LOS INTERESADOS:
