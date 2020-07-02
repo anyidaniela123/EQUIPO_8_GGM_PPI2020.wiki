@@ -29,5 +29,7 @@ Desarrollar un programa que permita brindar información de los sitios de atenci
 
 ## VISIÓN DEL PRODUCTO:
 Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de emergencia 
+## DESCRIPCIÓN DE LOS INTERESADOS:
+![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/Presentaci%C3%B3n1%20(1).jpg)
 
 ## VALIDACIÓN DE CINCO USUARIOS:
