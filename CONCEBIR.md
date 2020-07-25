@@ -13,10 +13,10 @@ su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mor
 
 ## OBJETIVO GENERAL:
 
-Desarrollar un programa que permita brindar información de los sitios de atención hospitalarios para que las personas puedan saber en qué sitio les brindan un servicio médico.
+Desarrollar una aplicación móvil que permita brindar información de los sitios de atención hospitalarios según la gravedad de su emergencia para que así las personas puedan saber en qué sitio les brindan un buen servicio médico.
 
 ## DIAGRAMA DE ESPINA DE PESCADO:
-![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/Diapositiva1%20(1).JPG)
+
 
 
 ## IDENTIFICACIÓN DE LOS INTERESADOS:
@@ -30,10 +30,6 @@ Desarrollar un programa que permita brindar información de los sitios de atenci
 ## VISIÓN DEL PRODUCTO:
 Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de emergencia 
 ## DESCRIPCIÓN DE LOS INTERESADOS:
-![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/Presentaci%C3%B3n1%20(1).jpg)
-![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/1.JPG)
-![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/2.JPG)
-![](https://raw.githubusercontent.com/anyidaniela123/griddb/master/3.JPG)
-[[https://raw.githubusercontent.com/anyidaniela123/griddb/master/Diapositiva1.JPG]]
+
 
 ## VALIDACIÓN DE CINCO USUARIOS:
