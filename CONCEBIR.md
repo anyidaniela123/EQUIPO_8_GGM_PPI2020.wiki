@@ -14,6 +14,8 @@ terminales, accidentes o pacientes en estado crítico que no reciben una atenci�
 cuentan con un servicio que les permita identificar los sitios de atención para que no se esté movilizando
 de un sitio a otro donde no le van a prestar el servicio de salud.
 
+![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Cuadro%20de%20vision%20de%20interesados.png)
+
 ## ALCANCE: 
 
 Ayudar a las personas ahorrar tiempo y dinero para que puedan adquirir una mejor atención en
