@@ -1,3 +1,11 @@
+
+
+ ESPINA DE PESCADO
+https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/MALA%20ATENCI%C3%93N%20EN%20LA%20SALUD.png
+
+
+
+
 ## DESCRIPCIÓN DEL PROBLEMA: 
 
 En la ciudad de Medellín, el porcentaje  de mortalidad en las personas es de un 60%
