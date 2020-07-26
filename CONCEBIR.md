@@ -28,7 +28,8 @@ Desarrollar una aplicación móvil que permita brindar información de los sitio
 ## VISIÓN DEL PRODUCTO:
 Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de una emergencia 
 
-
+## TABLERO DE VISION DEL PRODUCTO:
+![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Tablero%20de%20vision%20del%20prod.png)
 
 ## IDENTIFICACIÓN DE LOS INTERESADOS:
 * Claudia Arango Ocampo
