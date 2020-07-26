@@ -1,7 +1,7 @@
 ## DESCRIPCIÓN DEL PROBLEMA: 
 
-En la ciudad de Medellín, el porcentaje de mortalidad de
-personas a causa de no recibir una atención oportuna de salud como en casos de enfermedades
+En la ciudad de Medellín, el porcentaje  de mortalidad en las personas es de un 60%
+a causa de no recibir una atención oportuna de salud como en casos de enfermedades
 terminales, accidentes o pacientes en estado crítico que no reciben una atención adecuada por que no
 cuentan con un servicio que les permita identificar los sitios de atención para que no se esté movilizando
 de un sitio a otro donde no le van a prestar el servicio de salud.
@@ -13,7 +13,7 @@ su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mor
 
 ## OBJETIVO GENERAL:
 
-Desarrollar una aplicación móvil que permita brindar información de los sitios de atención hospitalarios según la gravedad de su emergencia para que así las personas puedan saber en qué sitio les brindan un buen servicio médico.
+Desarrollar una aplicación móvil que permita brindar información de los sitios de atención hospitalarios según la gravedad de su emergencia y de su identidad medica, para que así las personas puedan saber en qué sitio les pueden brindar un buen servicio médico.
 
 ## DIAGRAMA DE ESPINA DE PESCADO:
 
@@ -28,7 +28,7 @@ Desarrollar una aplicación móvil que permita brindar información de los sitio
 
 
 ## VISIÓN DEL PRODUCTO:
-Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de emergencia 
+Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de una emergencia 
 ## DESCRIPCIÓN DE LOS INTERESADOS:
 
 
