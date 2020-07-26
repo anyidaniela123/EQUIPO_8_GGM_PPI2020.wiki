@@ -25,7 +25,8 @@ su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mor
 
 Desarrollar una aplicación móvil que permita brindar información de los sitios de atención hospitalarios según la gravedad de su emergencia y de su identidad medica, para que así las personas puedan saber en qué sitio les pueden brindar un buen servicio médico.
 
-## DIAGRAMA DE ESPINA DE PESCADO:
+## VISIÓN DEL PRODUCTO:
+Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de una emergencia 
 
 
 
@@ -37,8 +38,7 @@ Desarrollar una aplicación móvil que permita brindar información de los sitio
 * Jorge Arango Ocampo
 
 
-## VISIÓN DEL PRODUCTO:
-Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de una emergencia 
+
 ## DESCRIPCIÓN DE LOS INTERESADOS:
 
 
