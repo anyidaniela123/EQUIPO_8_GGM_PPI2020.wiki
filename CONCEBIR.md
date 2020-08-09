@@ -29,10 +29,10 @@ DECLARACIÓN DE CADA UNO DE LOS INTERESADOS
        ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva5.PNG?raw=true)
 
 
-
+## VISIÓN DEL PRODUCTO:
+Implementar un aplicativo móvil creativo, innovador, seguro e integral y accesible para que en caso de emergencia le brindemos un centro hospitalario más cercano según el punto en donde ocurrió su accidente o enfermedad  y su seguro médico para que así no haiga pérdida de tiempo y salvar mas vidas.
 
 ## ALCANCE: 
-
 Ayudar a las personas ahorrar tiempo y dinero para que puedan adquirir una mejor atención en
 su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mortalidad.
 
@@ -40,8 +40,6 @@ su salud en el lugar correspondiente y así mismo disminuir el porcentaje de mor
 
 Desarrollar una aplicación móvil que permita brindar información de los sitios de atención hospitalarios según la gravedad de su emergencia y de su identidad medica, para que así las personas puedan saber en qué sitio les pueden brindar un buen servicio médico.
 
-## VISIÓN DEL PRODUCTO:
-Crear y liderar una aplicación móvil innovadora, segura e integral para lograr que no haiga complejidad en el desplazamiento de las personas en caso de una emergencia 
 
 ## TABLERO DE VISION DEL PRODUCTO:
 ![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Tablero%20de%20vision%20del%20prod.png)
