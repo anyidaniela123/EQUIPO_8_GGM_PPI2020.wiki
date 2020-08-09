@@ -1,11 +1,11 @@
-### Prototipo de baja fidelidad
+### ### Prototipo de baja fidelidad
 
 
 
 
 
 
-``### ### HISTORIA DE USUARIOS Y CRITERIOS DE EVALUACIÓN ``
+ ### HISTORIA DE USUARIOS Y CRITERIOS DE EVALUACIÓN ``
 
 
 
@@ -21,4 +21,17 @@
 
 
 
+### CUADRO DE OBJETOS OOUX
+
+
+
+
+
+### FLUJO DE TAREAS POR FUNCIONALIDADES 
+
+
+
+
+
+VALIDACIÓN DEL PROTOTIPO CON 5 USUARIOS
 
