@@ -1,7 +1,7 @@
 
 
  ## ESPINA DE PESCADO:
-![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/MALA%20ATENCI%C3%93N%20EN%20LA%20SALUD.png)
+                ![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/MALA%20ATENCI%C3%93N%20EN%20LA%20SALUD.png)
 
 
 
@@ -15,6 +15,16 @@ cuentan con un servicio que les permita identificar los sitios de atención para
 de un sitio a otro donde no le van a prestar el servicio de salud.
 
 ![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Cuadro%20de%20vision%20de%20interesados.png)
+
+Identificación de los interesados
+
+
+
+
+DECLARACIÓN DE CADA UNO DE LOS INTERESADOS
+
+
+
 
 ## ALCANCE: 
 
