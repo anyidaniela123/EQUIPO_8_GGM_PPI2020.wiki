@@ -25,6 +25,9 @@ de un sitio a otro donde no le van a prestar el servicio de salud.
 ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%201.PNG?raw=true)         
 ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%202.PNG?raw=true)          
 ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%203.PNG?raw=true)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%204.PNG?raw=true)
+
+
 
 ## VISIÓN DEL PRODUCTO:
 Implementar un aplicativo móvil creativo, innovador, seguro e integral y accesible para que en caso de emergencia le brindemos un centro hospitalario más cercano según el punto en donde ocurrió su accidente o enfermedad  y su seguro médico para que así no haiga pérdida de tiempo y salvar mas vidas.
