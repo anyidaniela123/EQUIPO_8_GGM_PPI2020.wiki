@@ -22,13 +22,7 @@ de un sitio a otro donde no le van a prestar el servicio de salud.
 
 
 ### DECLARACIÓN DE CADA UNO DE LOS INTERESADOS
-         ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva1.PNG?raw=true)
-         ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva2.PNG?raw=true)
-         ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva3.PNG?raw=true)
-         ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva4.PNG?raw=true)
-          ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva5.PNG?raw=true)
-      
-     
+         
 
 
 ## VISIÓN DEL PRODUCTO:
