@@ -1,4 +1,4 @@
-### ### Prototipo de baja fidelidad
+###  Prototipo de baja fidelidad
 
 
 
@@ -33,5 +33,5 @@
 
 
 
-VALIDACIÓN DEL PROTOTIPO CON 5 USUARIOS
+### VALIDACIÓN DEL PROTOTIPO CON 5 USUARIOS
 
