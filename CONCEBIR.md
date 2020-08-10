@@ -44,16 +44,7 @@ Desarrollar una aplicación móvil que permita brindar información de los sitio
 ## TABLERO DE VISION DEL PRODUCTO:
 ![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Tablero%20de%20vision%20del%20prod.png)
 
-## IDENTIFICACIÓN DE LOS INTERESADOS:
-* Claudia Arango Ocampo
-* Diego Arango Ocampo
-* Blanca Nery Higuita Rueda
-* Luz Marina Rueda Manco
-* Jorge Arango Ocampo
-
-
-
-## DESCRIPCIÓN DE LOS INTERESADOS:
-
 
 ## VALIDACIÓN DE CINCO USUARIOS:
+
+
