@@ -43,7 +43,7 @@ Desarrollar una aplicación móvil que permita brindar información de los sitio
 
 
 ## VALIDACIÓN DE CINCO USUARIOS:
-
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Validaci%C3%B3n.PNG?raw=true)
 
 
   
