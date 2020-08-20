@@ -7,8 +7,7 @@
 
  ### HISTORIA DE USUARIOS Y CRITERIOS DE EVALUACIÓN 
 
-https://user-images.githubusercontent.com/66630818/90768033-6c94b400-e2ee-11ea-9006-659c6a3744cf.JPG
-
+![](https://user-images.githubusercontent.com/66630818/90768033-6c94b400-e2ee-11ea-9006-659c6a3744cf.JPG)
 
 
 
