@@ -34,7 +34,7 @@
 
 ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Flujo%20de%20tareas%202.png?raw=true)
 
-
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Presentaci%C3%B3n%20sin%20t%C3%ADtulo.png?raw=true)
 
 ### VALIDACIÓN DEL PROTOTIPO CON 5 USUARIOS
 
