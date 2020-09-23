@@ -1,7 +1,7 @@
 
 
  ## ESPINA DE PESCADO:
-![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/MALA%20ATENCI%C3%93N%20EN%20LA%20SALUD.png)
+![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Informacion_PPI/MALA%20ATENCI%C3%93N%20EN%20LA%20SALUD.png)
 
 
 
@@ -19,11 +19,11 @@ de un sitio a otro donde no le van a prestar el servicio de salud.
 ![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Cuadro%20de%20vision%20de%20interesados.png)
 
 ### DECLARACIÓN DE CADA UNO DE LOS INTERESADOS
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%201.PNG?raw=true)         
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%202.PNG?raw=true)          
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%203.PNG?raw=true)
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%204.PNG?raw=true)
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadrante%205.PNG?raw=true)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Informacion_PPI/cuadrante%201.PNG?raw=true)         
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Informacion_PPI/cuadrante%202.PNG?raw=true)          
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Informacion_PPI/cuadrante%203.PNG?raw=true)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Informacion_PPI/cuadrante%204.PNG?raw=true)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Informacion_PPI/cuadrante%205.PNG?raw=true)
 
 
 ## VISIÓN DEL PRODUCTO:
@@ -39,11 +39,11 @@ Desarrollar una aplicación móvil que permita brindar información de los sitio
 
 
 ## TABLERO DE VISION DEL PRODUCTO:
-![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Tablero%20de%20vision%20del%20prod.png)
+![](https://raw.githubusercontent.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/master/Informacion_PPI/Tablero%20de%20vision%20del%20prod.png)
 
 
 ## VALIDACIÓN DE CINCO USUARIOS:
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Validaci%C3%B3n.PNG?raw=true)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Informacion_PPI/Validaci%C3%B3n.PNG?raw=true)
 
 
   
