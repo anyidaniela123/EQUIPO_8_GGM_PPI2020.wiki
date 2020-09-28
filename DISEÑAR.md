@@ -23,7 +23,7 @@
 
 ### CUADRO DE OBJETOS OOUX
 
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva1.PNG?raw=true)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/cuadro%20de%20objetos%20OOX.PNG?raw=true)
 
 
 
