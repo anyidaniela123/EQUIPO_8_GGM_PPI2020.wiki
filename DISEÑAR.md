@@ -15,7 +15,8 @@
 
 
 ### MAPA DE HISTORIA DE USUARIOS 
-![](https://user-images.githubusercontent.com/66630818/90771610-d6638c80-e2f3-11ea-9433-29ac0f377a74.jpg)
+
+![](file:///C:/Users/Alirio%20Tangarife/Documents/GitHub/EQUIPO_8_GGM_PPI2020/Informacion_PPI/flujo%20de%20tareas%201.png)
 
 
 
