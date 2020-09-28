@@ -33,3 +33,5 @@
 ### FLUJO DE TAREAS POR FUNCIONALIDADES 
 
 ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/flujo%20de%20tareas%201.png)_
+
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Flujo%20de%20tareas%202.png)
