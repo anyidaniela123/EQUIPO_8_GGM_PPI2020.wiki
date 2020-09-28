@@ -32,4 +32,4 @@
 
 ### FLUJO DE TAREAS POR FUNCIONALIDADES 
 
-![](file:///C:/Users/Alirio%20Tangarife/Documents/GitHub/EQUIPO_8_GGM_PPI2020/Informacion_PPI/flujo%20de%20tareas%201.png)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/flujo%20de%20tareas%201.png)_
