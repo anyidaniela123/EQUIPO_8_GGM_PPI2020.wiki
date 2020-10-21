@@ -1,2 +1,5 @@
 # MODELO ENTIDAD-RELACIÓN
 ![](https://user-images.githubusercontent.com/66630818/93035620-cd898080-f63d-11ea-9264-029067f89e8b.jpeg)
+
+# Video avance del proyecto
+[GUÍA_SALUD](https://www.youtube.com/watch?v=Az3S9mcoSkQ)
