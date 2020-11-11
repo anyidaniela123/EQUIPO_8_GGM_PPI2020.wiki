@@ -1,5 +1,5 @@
 # MODELO ENTIDAD-RELACIÓN
-![](https://user-images.githubusercontent.com/66630818/93035620-cd898080-f63d-11ea-9264-029067f89e8b.jpeg)
+![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva1.JPG)
 
 # SERVICIOS
 ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva1.JPG)
