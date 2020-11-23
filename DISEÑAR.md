@@ -18,7 +18,7 @@
 ![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Untitled%20Document.png)
 
 VALIDACIÓN CON 5 USUARIOS 
-![](https://github.com/anyidaniela123/EQUIPO_8_GGM_PPI2020/blob/master/Diapositiva1.JPG?raw=true)
+
 
 
 ### CUADRO DE OBJETOS OOUX
