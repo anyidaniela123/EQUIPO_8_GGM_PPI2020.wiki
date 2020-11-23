@@ -11,4 +11,3 @@
 # Video avance del proyecto
 [GUÍA_SALUD](https://www.youtube.com/watch?v=Az3S9mcoSkQ)
 
-
